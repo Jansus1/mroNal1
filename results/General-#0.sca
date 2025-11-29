@@ -1,0 +1,103 @@
+version 3
+run General-0-20251129-18:45:29-3480
+attr configname General
+attr datetime 20251129-18:45:29
+attr datetimef 20251129-184529
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network p2p
+attr processid 3480
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config debug-on-errors true
+config network p2p
+
+par p2p.queue_A typename "\"myQueue\""
+par p2p.queue_A capacity 100
+par p2p.queue_A mean 2.12717s
+attr unit s
+par p2p.queue_A stddev 1.06359s
+attr unit s
+par p2p.queue_A serviceTime "truncnormal(mean, stddev)"
+attr unit s
+par p2p.queue_A kindIndeks 0
+par p2p.queue_B typename "\"myQueue\""
+par p2p.queue_B capacity 100
+par p2p.queue_B mean 2.07886s
+attr unit s
+par p2p.queue_B stddev 1.03943s
+attr unit s
+par p2p.queue_B serviceTime "truncnormal(mean, stddev)"
+attr unit s
+par p2p.queue_B kindIndeks 1
+par p2p.queue_C typename "\"myQueue\""
+par p2p.queue_C capacity 100
+par p2p.queue_C mean 1.87983s
+attr unit s
+par p2p.queue_C stddev 0.939915s
+attr unit s
+par p2p.queue_C serviceTime "truncnormal(mean, stddev)"
+attr unit s
+par p2p.queue_C kindIndeks 2
+par p2p.queue_D typename "\"myQueue\""
+par p2p.queue_D capacity 100
+par p2p.queue_D mean 0.326467s
+attr unit s
+par p2p.queue_D stddev 0.163234s
+attr unit s
+par p2p.queue_D serviceTime "truncnormal(mean, stddev)"
+attr unit s
+par p2p.queue_D kindIndeks 3
+par p2p.source_A typename "\"mySource\""
+par p2p.source_A maxJobs 10000
+par p2p.source_A numJobs 1
+par p2p.source_A interArrivalTime "uniform(0s, 3s)"
+attr unit s
+par p2p.source_A startTime 10s
+attr unit s
+par p2p.source_A stopTime 3600s
+attr unit s
+par p2p.source_A kindIndeks 3
+par p2p.source_B typename "\"mySource\""
+par p2p.source_B maxJobs 10000
+par p2p.source_B numJobs 1
+par p2p.source_B interArrivalTime "uniform(0s, 3s)"
+attr unit s
+par p2p.source_B startTime 10s
+attr unit s
+par p2p.source_B stopTime 3600s
+attr unit s
+par p2p.source_B kindIndeks 0
+par p2p.source_C typename "\"mySource\""
+par p2p.source_C maxJobs 10000
+par p2p.source_C numJobs 1
+par p2p.source_C interArrivalTime "uniform(0s, 3s)"
+attr unit s
+par p2p.source_C startTime 10s
+attr unit s
+par p2p.source_C stopTime 3600s
+attr unit s
+par p2p.source_C kindIndeks 3
+par p2p.source_D typename "\"mySource\""
+par p2p.source_D maxJobs 10000
+par p2p.source_D numJobs 1
+par p2p.source_D interArrivalTime "uniform(0s, 3s)"
+attr unit s
+par p2p.source_D startTime 10s
+attr unit s
+par p2p.source_D stopTime 3600s
+attr unit s
+par p2p.source_D kindIndeks 1
+par p2p.sink_A typename "\"mySink\""
+par p2p.sink_B typename "\"mySink\""
+par p2p.sink_C typename "\"mySink\""
+par p2p.sink_D typename "\"mySink\""
+par p2p typename "\"p2p\""
+
